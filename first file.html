@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aabishkar Guragain | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #2b1b14;
+      color: #f5f5f4;
+      line-height: 1.6;
+      background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+      padding-top: 70px;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    header {
+      padding: 60px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #3e2723, #1b0f0a);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('https://www.transparenttextures.com/patterns/coffee.png');
+      opacity: 0.25;
+      pointer-events: none;
+    }
+
+    header .info {
+      max-width: 55%;
+      font-size: 1.2rem;
+    }
+
+    header h1 {
+      margin-bottom: 15px;
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    header .profile-img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #d7ccc8;
+      background: #4e342e;
+      margin-left: 20px;
+    }
+
+    header .profile-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #3e2723;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #f5f5f4;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      border-left: 5px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .card {
+      background: #3e2723;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+      border: 1px solid #5d4037;
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      margin-bottom: 15px;
+    }
+
+    .skill span {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.1rem;
+    }
+
+    .bar {
+      background: #1e293b;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .bar div {
+      height: 12px;
+      background: #38bdf8;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      font-size: 1.1rem;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #5d4037;
+      background: #4e342e;
+      color: #f5f5f4;
+      font-size: 1.1rem;
+    }
+
+    form button {
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #38bdf8;
+      color: #020617;
+      font-weight: bold;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #0ea5e9;
+    }
+
+    footer {
+      text-align: left;
+      padding: 40px 20px;
+      background: #3e2723;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 1.1rem;
+      color: #f5f5f4;
+    }
+
+    footer .info {
+      max-width: 60%;
+      
+    }
+    
+    footer .profile-img-footer {
+     
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #d7ccc8;
+      background: #4e342e;
+      margin-left: 20px;
+    }
+    
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#Project">Project Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div class="info">
+    <h1>Aabishkar Guragain</h1>
+    <p>Web Developer | Tech Enthusiast</p>
+    <p>Kathmandu, Nepal</p>
+    <p>I am Aabishkar Guragain, an learner in Data Analyst and 
+      Web Developer based in Kathmandu, Nepal. I have a strong 
+      passion for learning new technologies and applying them 
+      to solve real-world problems.</p>
+  </div>
+  <div class="profile-img">
+    <img src="image.png" alt="Profile Photo" />
+  </div>
+</header>
+
+<!-- Sections remain the same with increased font inside .card elements -->
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I specialize in Cooking and web development 
+      with hands-on experience in Python, JavaScript, and modern web frameProjects. I enjoy Projecting on data visualization projects, building responsive websites, and learning new technologies that enhance my skills and professional growth.</p>
+  </div>
+</section>
+
+<section id="Project">
+  <h2>Project Experience</h2>
+  <div class="card">
+    <h3>Content Writer & Tech Contributor</h3>
+    <p><b>Freelance</b> | 2023 – Present</p>
+    <p>Created technical articles, blogs, and documentation related to technology, cybersecurity, and web development. Developed tutorials, guides, and SEO-friendly content to educate readers and showcase expertise.</p>
+  </div>
+  <div class="card">
+    <h3>Intern – IT & Data Support</h3>
+    <p><b>Local Organization</b> | Internship</p>
+    <p>Assisted with data entry, reporting, and system maintenance. Learned practical skills in database management, data visualization, and IT support to aid organizational efficiency.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills & Expertise</h2>
+  <div class="card">
+    <div class="skill">
+      <span><b>C Programming</b><b>40%</b></span>
+      <div class="bar"><div style="width:40%"></div></div>
+    </div>
+    <div class="skill">
+      <span><b>C#</b><b>50%</b></span>
+      <div class="bar"><div style="width:50%"></div></div>
+    </div>
+    <div class="skill">
+      <span><b>HTML / CSS / JavaScript</b><b>40%</b></span>
+      <div class="bar"><div style="width:40%"></div></div>
+    </div>
+
+
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications & Internships</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Data Analysis Fundamentals</h3>
+      <p>Online Certification - Learned data cleaning, processing, and visualization techniques using Python and Excel. Gained insights into practical data-driven decision-making.</p>
+    </div>
+    <div class="card">
+      <h3>Cybersecurity Awareness</h3>
+      <p>Online Course - Gained basic understanding of security concepts, common threats, and best practices to protect information and systems.</p>
+    </div>
+    <div class="card">
+      <h3>Web Development Internship</h3>
+      <p>Practical experience with front-end technologies including HTML, CSS, JavaScript, and basic backend integration. Developed small projects showcasing responsive and dynamic websites.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>Bachelor Level (Running)</h3>
+    <p>Bachelor  in Computer Application</p>
+    <p>Kathmandu, Nepal</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="text" name="subject" placeholder="Subject" />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="info">
+    <p><b>Aabishkar Guragain</b></p>
+    <p>Email: guragainaabishkar@gmail.com</p>
+    <p>Phone: +977-9741852418</p>
+    <p>Kathmandu, Nepal</p>
+  </div>
+  </footer>
+</body>
+</html>
